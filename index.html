@@ -26,26 +26,29 @@ input,textarea,select{width:100%;padding:12px;border:1px solid #ffffff2b;border-
 .insta-set-row select{width:90px;margin:0}
 .header-coins{background:#ffcc0022;border:1px solid #ffcc00aa;border-radius:20px;padding:5px 10px;font-size:13px;font-weight:bold;color:#ffcc00;cursor:pointer;display:flex;align-items:center;gap:4px;white-space:nowrap}
 .wallet-balance{background:linear-gradient(135deg,#ffcc00,#ff8a00);color:#000;border-radius:20px;padding:18px;text-align:center;margin:10px 0}
-/* CARTOON LUDO - SAMPLE 3 */
-.ludo-panel{background:linear-gradient(180deg,#a05a2c,#7a3f16);border:3px solid #ffcf87;border-radius:24px;padding:12px;margin:8px 0;box-shadow:inset 0 2px 0 #ffffff55,0 8px 20px #0008}
-.ludo-title{font-size:26px;font-weight:900;color:#fff;text-shadow:0 3px 0 #d35400,0 5px 8px #0008;letter-spacing:1px}
-.ludo-stage{position:relative;max-width:470px;margin:10px auto;padding:52px 6px}
-.ludo-wrap{background:linear-gradient(145deg,#fff8e1,#ffe0b2);border-radius:22px;padding:7px;box-shadow:0 8px 0 #5d2d0c,0 12px 22px #0009}
-.ludo-board{position:relative;width:100%;aspect-ratio:1;background:#fffdf5;border:3px solid #5d2d0c;border-radius:16px;overflow:hidden}
-.ludo-cell{position:absolute;border:1px solid #d7b98a;background:#fffdf5;color:#8d5524;font-size:9px;display:flex;align-items:center;justify-content:center;border-radius:3px}
-.ludo-token{position:absolute;width:5.6%;height:5.6%;border-radius:50% 50% 50% 50%/55% 55% 45% 45%;border:2px solid #fff;box-shadow:0 3px 0 #0006,0 5px 8px #0007;z-index:6;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:bold;cursor:pointer;transform:translate(-50%,-58%);transition:left .3s,top .3s;text-shadow:0 1px 2px #0009}
-.ludo-token.movable{animation:lbounce .45s infinite alternate;outline:3px solid #fff;box-shadow:0 0 0 3px #000,0 8px 14px #0009;z-index:9}
-@keyframes lbounce{from{transform:translate(-50%,-58%) scale(1)}to{transform:translate(-50%,-78%) scale(1.22)}}
-.ludo-corner{position:absolute;width:74px;text-align:center;z-index:10}
-.ludo-corner .pname{font-size:10px;font-weight:bold;background:#00000066;border-radius:12px;padding:3px 4px;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ludo-dice4{width:52px;height:52px;margin:auto;background:linear-gradient(145deg,#fff,#ffe9c9);color:#222;border:3px solid #5d2d0c;border-radius:14px;font-size:32px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 0 #5d2d0c;cursor:pointer}
-.ludo-corner.active .ludo-dice4{animation:ldice .5s infinite alternate;border-color:#fff;box-shadow:0 0 0 3px #ffcc00,0 6px 0 #5d2d0c}
+/* CARTOON LUDO HD */
+.ludo-panel{background:linear-gradient(180deg,#b06a35,#7a3f16 60%,#5d2d0c);border:3px solid #ffd28a;border-radius:26px;padding:14px;margin:8px 0;box-shadow:inset 0 3px 0 #ffffff66,inset 0 -6px 14px #00000055,0 10px 24px #000a}
+.ludo-title{font-size:30px;font-weight:900;color:#fff;text-shadow:0 3px 0 #d35400,0 6px 10px #0009;letter-spacing:2px}
+.ludo-stage{position:relative;max-width:480px;margin:12px auto;padding:56px 4px}
+.ludo-wrap{background:linear-gradient(145deg,#fffdf5,#ffe3ae);border-radius:24px;padding:8px;box-shadow:0 10px 0 #4a2408,0 16px 28px #000a,inset 0 2px 0 #fff}
+.ludo-board{position:relative;width:100%;aspect-ratio:1;background:#fffdf5;border:4px solid #4a2408;border-radius:18px;overflow:hidden;box-shadow:inset 0 0 18px #d7b98a88}
+.ludo-cell{position:absolute;border:1px solid #e3c493;background:linear-gradient(145deg,#ffffff,#fff6df);color:#8d5524;font-size:10px;display:flex;align-items:center;justify-content:center}
+.ludo-basepanel{position:absolute;background:#fffdf8;border:3px solid #00000022;border-radius:18%;box-shadow:inset 0 3px 8px #0002,0 3px 6px #0003;z-index:2}
+.ludo-basecircle{position:absolute;border-radius:50%;transform:translate(-50%,-50%);border:2px solid #00000018;box-shadow:inset 0 2px 5px #0003;z-index:2}
+.ludo-center{position:absolute;z-index:3;display:flex;align-items:center;justify-content:center;font-size:20px;background:conic-gradient(from 45deg,#ff3b30 0 25%,#00c853 0 50%,#ffcc00 0 75%,#2979ff 0);border:2px solid #4a2408;box-shadow:inset 0 0 10px #0005}
+.ludo-token{position:absolute;width:6.4%;height:6.4%;z-index:6;display:flex;align-items:center;justify-content:center;cursor:pointer;transform:translate(-50%,-60%);transition:left .3s,top .3s;font-size:24px;line-height:1;text-shadow:0 2px 0 #fff,0 4px 5px #0009;filter:drop-shadow(0 3px 2px #0007)}
+.ludo-token.movable{animation:lbounce .42s infinite alternate;z-index:9;filter:drop-shadow(0 0 6px #ffcc00) drop-shadow(0 5px 4px #0009)}
+@keyframes lbounce{from{transform:translate(-50%,-60%) scale(1)}to{transform:translate(-50%,-85%) scale(1.25)}}
+.ludo-corner{position:absolute;width:78px;text-align:center;z-index:10}
+.ludo-corner .pname{font-size:10px;font-weight:bold;background:#00000077;color:#fff;border-radius:12px;padding:4px;margin-bottom:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ludo-dice4{width:56px;height:56px;margin:auto;background:radial-gradient(circle at 30% 25%,#ffffff,#ffe9c9 70%,#f5cf8f);color:#222;border:3px solid #4a2408;border-radius:15px;font-size:40px;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 0 #4a2408,0 8px 12px #0008;cursor:pointer}
+.ludo-corner.active .ludo-dice4{animation:ldice .45s infinite alternate;border-color:#fff;box-shadow:0 0 0 3px #ffcc00,0 0 18px #ffcc00,0 6px 0 #4a2408}
 .ludo-corner.active .pname{background:#ffcc00;color:#000}
-@keyframes ldice{from{transform:rotate(-4deg) scale(1)}to{transform:rotate(4deg) scale(1.1)}}
-.ludo-corner.off{opacity:.45}.ludo-corner.off .ludo-dice4{cursor:default}
+@keyframes ldice{from{transform:rotate(-5deg) scale(1)}to{transform:rotate(5deg) scale(1.12)}}
+.ludo-corner.off{opacity:.4}.ludo-corner.off .ludo-dice4{cursor:default}
 .corner0{top:0;left:0}.corner1{top:0;right:0}.corner2{bottom:0;right:0}.corner3{bottom:0;left:0}
 .ludo-mode-btn{flex:1;min-width:130px;border:2px solid #fff3;box-shadow:0 4px 0 #0006}
-.ludo-status{background:#fff3cd;color:#5d2d0c;border:2px solid #ffcf87;border-radius:16px;padding:9px;font-weight:bold;margin:8px 0}
+.ludo-status{background:linear-gradient(145deg,#fff8d6,#ffe9a8);color:#5d2d0c;border:2px solid #ffd28a;border-radius:16px;padding:10px;font-weight:bold;margin:8px 0;box-shadow:0 4px 0 #4a2408}
 </style></head>
 <body class="theme-pink">
 <div id="loginScreen" class="login" style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at top,#58145b,#180018 55%,#050005)"><div class="card" style="text-align:center;max-width:400px;width:100%"><div style="font-size:55px">❤️</div><h1>Do Dil Ek Jaan</h1><p class="small">Welcome</p><button id="loginBtn" style="margin-top:15px">Continue with Google</button></div></div>
